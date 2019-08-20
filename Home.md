@@ -14,15 +14,15 @@ One can comment lines to select which samples to run on.
    ```
    voms-proxy-init -voms cms
    ```
-2. Create the job scripts (for example, the 2018 Data):
+2. Create the job scripts (for example, the 4lX MC):
     ```
-    batch_Condor.py samples_2018_Data.csv
+    batch_Condor.py samples_4lX_MC.csv
     ```
-    The job scripts are creaded in a folder named PROD_\<name_of_csv_file\>_\<CJLST_framework_commit_number\>, eg. PROD_samples_2018_Data_b738728 in this case.
+    The job scripts are creaded in a folder named PROD_\<name_of_csv_file\>_\<framework_commit_number\>, eg. PROD_samples_4lX_MC_4b32edc in this case.
 
 3. Submit the jobs (from lxplus; does not work from private machines):
     ```
-    cd PROD_samples_2018_Data_b738728
+    cd PROD_samples_4lX_MC_4b32edc
     resubmit_Condor.csh
     ```
 
