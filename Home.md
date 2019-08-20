@@ -10,7 +10,7 @@ One can comment lines to select which samples to run on.
 
 ### Steps for a full production:
 
-From the sub directory test/prod/ :
+From the sub directory _test/prod/_ :
 
 1. Setup your GRID credentials:
    ```
