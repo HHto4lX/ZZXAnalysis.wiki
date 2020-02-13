@@ -63,7 +63,7 @@ From the sub directory **test/prod/** :
         moveTrees.csh <YYMMDD>
         ```
         (This takes a while.)
-        After this operation, all the hadd’ed trees are located in /eos/user/a/acappati/samples_4lX/\<YYMMDD\> .
+        After this operation, all the hadd’ed trees are located in /eos/user/a/acappati/samples_HH4lbb/\<YYMMDD\> .
 
 
 # Notes for advanced usage
