@@ -45,7 +45,7 @@ From the sub directory **test/prod/** :
     
     ```
     cleanup.csh
-    resubmit_Condor.csh.csh
+    resubmit_Condor.csh
     checkProd.csh
     # wait all jobs to finish
     ```
