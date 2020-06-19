@@ -57,13 +57,6 @@ From the sub directory **test/prod/** :
         ```
         haddChunks.py AAAOK
         ```
-    * For a central production: from lxplus, run the following script (from the submission folder) to move the trees to the standard path and add all chunks:
-        
-        ```
-        moveTrees.csh <YYMMDD>
-        ```
-        (This takes a while.)
-        After this operation, all the hadd’ed trees are located in /eos/user/a/acappati/samples_HH4lbb/\<YYMMDD\> .
 
 
 # Notes for advanced usage
